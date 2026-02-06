@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Config (enthält IP-Adressen und Passwörter, wird bei erstem Start aus Defaults erzeugt)
+config.json
+
+# Laufzeit-Daten
+aufzeichnungen/
+
+# Duplikate (existieren bereits in assets/)
+/background.jpg
+/logo.png
+
+# Referenzdokumente
+*.xlsx
